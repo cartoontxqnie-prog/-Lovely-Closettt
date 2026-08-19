@@ -1,0 +1,256 @@
+Put your HTML text here<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lovely Closet</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Kanit',sans-serif;
+}
+
+body{
+    background:#FFF7FB;
+    color:#444;
+}
+
+/* Header */
+
+header{
+    background:linear-gradient(90deg,#FFC7E3,#FFD8BE,#FFF3B0);
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#ff4f8b;
+}
+
+nav a{
+    text-decoration:none;
+    color:#555;
+    margin-left:25px;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#ff4f8b;
+}
+
+/* Hero */
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:70px 8%;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero h1{
+    font-size:55px;
+    color:#ff5b95;
+}
+
+.hero p{
+    margin:20px 0;
+    line-height:1.8;
+    color:#666;
+}
+
+.hero button{
+    background:#ff5b95;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:17px;
+    transition:.3s;
+}
+
+.hero button:hover{
+    transform:scale(1.05);
+    background:#ff3d81;
+}
+
+.hero img{
+    width:420px;
+    border-radius:30px;
+}
+
+/* Product */
+
+.section-title{
+    text-align:center;
+    margin:40px 0;
+    color:#ff5b95;
+    font-size:38px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    padding:0 8% 60px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.card-body{
+    padding:20px;
+}
+
+.card h3{
+    color:#ff4f8b;
+}
+
+.price{
+    color:#ff9d00;
+    font-size:22px;
+    margin:10px 0;
+}
+
+.buy{
+    width:100%;
+    padding:12px;
+    background:#ff5b95;
+    border:none;
+    color:white;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+.buy:hover{
+    background:#ff3d81;
+}
+
+/* Footer */
+
+footer{
+    background:#FFD6E8;
+    text-align:center;
+    padding:25px;
+    color:#666;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">🌸 Lovely Closet</div>
+
+<nav>
+<a href="#">หน้าแรก</a>
+<a href="#">สินค้า</a>
+<a href="#">โปรโมชั่น</a>
+<a href="#">ติดต่อ</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+<h1>Fashion สดใส<br>สไตล์เกาหลี</h1>
+
+<p>
+เติมความน่ารักในทุกวัน ด้วยเสื้อผ้าแฟชั่นสุดคิวท์
+โทนพาสเทล คุณภาพดี ราคาน่ารัก
+พร้อมส่งทั่วประเทศไทย 💖
+</p>
+
+<button>🛍️ ช้อปเลย</button>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600" alt="fashion">
+
+</section>
+
+<h2 class="section-title">✨ New Collection ✨</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500">
+<div class="card-body">
+<h3>เดรสพาสเทล</h3>
+<p>ใส่เที่ยว คาเฟ่ ถ่ายรูปน่ารัก</p>
+<div class="price">฿490</div>
+<button class="buy">สั่งซื้อ</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=500">
+<div class="card-body">
+<h3>เสื้อไหมพรม</h3>
+<p>นุ่ม ใส่สบาย ทุกฤดู</p>
+<div class="price">฿390</div>
+<button class="buy">สั่งซื้อ</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500">
+<div class="card-body">
+<h3>กระโปรงพลีท</h3>
+<p>สไตล์เกาหลีสุดฮิต</p>
+<div class="price">฿450</div>
+<button class="buy">สั่งซื้อ</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=500">
+<div class="card-body">
+<h3>เซตแฟชั่น</h3>
+<p>พร้อมแมทช์ทุกลุค</p>
+<div class="price">฿690</div>
+<button class="buy">สั่งซื้อ</button>
+</div>
+</div>
+
+</div>
+
+<footer>
+
+💗 Lovely Closet | Fashion for Everyday ✨<br>
+Instagram : @txqnieCloset
+
+</footer>
+
+</body>
+</html>
